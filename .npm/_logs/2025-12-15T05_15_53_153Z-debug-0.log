@@ -1,0 +1,332 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.9.1
+2 info using node@v22.15.1
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/Tailwind/.npmrc
+5 silly config load:file:/home/.npmrc
+6 silly config load:file:/etc/npmrc
+7 verbose title npm i tailwindcss
+8 verbose argv "i" "--save-dev" "tailwindcss"
+9 verbose logfile logs-max:10 dir:/home/.npm/_logs/2025-12-15T05_15_53_153Z-
+10 verbose logfile /home/.npm/_logs/2025-12-15T05_15_53_153Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest tailwindcss@^2.2.17
+16 silly packumentCache full:https://registry.npmjs.org/tailwindcss cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/tailwindcss 1360ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmjs.org/tailwindcss set size:10014287 disposed:false
+19 silly fetch manifest autoprefixer@^10.0.2
+20 silly packumentCache full:https://registry.npmjs.org/autoprefixer cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/autoprefixer 801ms (cache updated)
+22 silly packumentCache full:https://registry.npmjs.org/autoprefixer set size:undefined disposed:false
+23 silly fetch manifest postcss@^8.1.0
+24 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/postcss 132ms (cache revalidated)
+26 silly packumentCache full:https://registry.npmjs.org/postcss set size:696248 disposed:false
+27 silly placeDep ROOT tailwindcss@2.2.19 REPLACE for: tailwind-playlist@1.0.0 want: ^2.2.17
+28 silly reify mark retired [
+28 silly reify   '/home/Tailwind/node_modules/tailwindcss',
+28 silly reify   '/home/Tailwind/node_modules/.bin/tailwind',
+28 silly reify   '/home/Tailwind/node_modules/.bin/tailwindcss'
+28 silly reify ]
+29 silly reify moves {
+29 silly reify   '/home/Tailwind/node_modules/tailwindcss': '/home/Tailwind/node_modules/.tailwindcss-c5CIApOr',
+29 silly reify   '/home/Tailwind/node_modules/.bin/tailwind': '/home/Tailwind/node_modules/.bin/.tailwind-qHDZnTrD',
+29 silly reify   '/home/Tailwind/node_modules/.bin/tailwindcss': '/home/Tailwind/node_modules/.bin/.tailwindcss-QnPhkGRz'
+29 silly reify }
+30 silly audit bulk request {
+30 silly audit   '@babel/code-frame': [ '7.15.8' ],
+30 silly audit   '@babel/helper-validator-identifier': [ '7.15.7' ],
+30 silly audit   '@babel/highlight': [ '7.14.5' ],
+30 silly audit   'ansi-styles': [ '3.2.1', '4.3.0' ],
+30 silly audit   chalk: [ '2.4.2', '4.1.2' ],
+30 silly audit   'color-convert': [ '1.9.3', '2.0.1' ],
+30 silly audit   'color-name': [ '1.1.3', '1.1.4' ],
+30 silly audit   'has-flag': [ '3.0.0', '4.0.0' ],
+30 silly audit   'supports-color': [ '5.5.0', '7.2.0' ],
+30 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+30 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+30 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+30 silly audit   '@types/parse-json': [ '4.0.0' ],
+30 silly audit   acorn: [ '7.4.1' ],
+30 silly audit   'acorn-node': [ '1.8.2' ],
+30 silly audit   'acorn-walk': [ '7.2.0' ],
+30 silly audit   anymatch: [ '3.1.2' ],
+30 silly audit   arg: [ '5.0.1' ],
+30 silly audit   autoprefixer: [ '10.3.7' ],
+30 silly audit   'balanced-match': [ '1.0.2' ],
+30 silly audit   'binary-extensions': [ '2.2.0' ],
+30 silly audit   'brace-expansion': [ '1.1.11' ],
+30 silly audit   braces: [ '3.0.2' ],
+30 silly audit   browserslist: [ '4.17.5' ],
+30 silly audit   picocolors: [ '1.0.0', '0.2.1' ],
+30 silly audit   bytes: [ '3.1.0' ],
+30 silly audit   callsites: [ '3.1.0' ],
+30 silly audit   'camelcase-css': [ '2.0.1' ],
+30 silly audit   'caniuse-lite': [ '1.0.30001271' ],
+30 silly audit   chokidar: [ '3.5.2' ],
+30 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+30 silly audit   color: [ '4.0.1' ],
+30 silly audit   'color-string': [ '1.6.0' ],
+30 silly audit   commander: [ '6.2.1' ],
+30 silly audit   'concat-map': [ '0.0.1' ],
+30 silly audit   cosmiconfig: [ '7.0.1' ],
+30 silly audit   'css-color-names': [ '0.0.4' ],
+30 silly audit   'css-unit-converter': [ '1.1.2' ],
+30 silly audit   cssesc: [ '3.0.0' ],
+30 silly audit   defined: [ '1.0.0' ],
+30 silly audit   detective: [ '5.2.0' ],
+30 silly audit   didyoumean: [ '1.2.2' ],
+30 silly audit   dlv: [ '1.1.3' ],
+30 silly audit   'electron-to-chromium': [ '1.3.881' ],
+30 silly audit   'error-ex': [ '1.3.2' ],
+30 silly audit   escalade: [ '3.1.1' ],
+30 silly audit   'escape-string-regexp': [ '1.0.5' ],
+30 silly audit   'fast-glob': [ '3.2.7' ],
+30 silly audit   fastq: [ '1.13.0' ],
+30 silly audit   'fill-range': [ '7.0.1' ],
+30 silly audit   'fraction.js': [ '4.1.1' ],
+30 silly audit   'fs-extra': [ '10.0.0' ],
+30 silly audit   'fs.realpath': [ '1.0.0' ],
+30 silly audit   fsevents: [ '2.3.2' ],
+30 silly audit   'function-bind': [ '1.1.1' ],
+30 silly audit   glob: [ '7.2.0' ],
+30 silly audit   'graceful-fs': [ '4.2.8' ],
+30 silly audit   has: [ '1.0.3' ],
+30 silly audit   'hex-color-regex': [ '1.1.0' ],
+30 silly audit   'hsl-regex': [ '1.0.0' ],
+30 silly audit   'hsla-regex': [ '1.0.0' ],
+30 silly audit   'html-tags': [ '3.1.0' ],
+30 silly audit   'import-cwd': [ '3.0.0' ],
+30 silly audit   'import-fresh': [ '3.3.0' ],
+30 silly audit   'import-from': [ '3.0.0' ],
+30 silly audit   'resolve-from': [ '5.0.0', '4.0.0' ],
+30 silly audit   inflight: [ '1.0.6' ],
+30 silly audit   inherits: [ '2.0.4' ],
+30 silly audit   'is-arrayish': [ '0.2.1', '0.3.2' ],
+30 silly audit   'is-binary-path': [ '2.1.0' ],
+30 silly audit   'is-color-stop': [ '1.1.0' ],
+30 silly audit   'is-core-module': [ '2.8.0' ],
+30 silly audit   'is-extglob': [ '2.1.1' ],
+30 silly audit   'is-glob': [ '4.0.3' ],
+30 silly audit   'is-number': [ '7.0.0' ],
+30 silly audit   'js-tokens': [ '4.0.0' ],
+30 silly audit   'json-parse-even-better-errors': [ '2.3.1' ],
+30 silly audit   jsonfile: [ '6.1.0' ],
+30 silly audit   lilconfig: [ '2.0.3' ],
+30 silly audit   'lines-and-columns': [ '1.1.6' ],
+30 silly audit   lodash: [ '4.17.21' ],
+30 silly audit   'lodash.topath': [ '4.5.2' ],
+30 silly audit   merge2: [ '1.4.1' ],
+30 silly audit   micromatch: [ '4.0.4' ],
+30 silly audit   minimatch: [ '3.0.4' ],
+30 silly audit   minimist: [ '1.2.5' ],
+30 silly audit   'modern-normalize': [ '1.1.0' ],
+30 silly audit   nanoid: [ '3.1.30' ],
+30 silly audit   'node-emoji': [ '1.11.0' ],
+30 silly audit   'node-releases': [ '2.0.1' ],
+30 silly audit   'normalize-path': [ '3.0.0' ],
+30 silly audit   'normalize-range': [ '0.1.2' ],
+30 silly audit   'object-hash': [ '2.2.0' ],
+30 silly audit   once: [ '1.4.0' ],
+30 silly audit   'parent-module': [ '1.0.1' ],
+30 silly audit   'parse-json': [ '5.2.0' ],
+30 silly audit   'path-is-absolute': [ '1.0.1' ],
+30 silly audit   'path-parse': [ '1.0.7' ],
+30 silly audit   'path-type': [ '4.0.0' ],
+30 silly audit   picomatch: [ '2.3.0' ],
+30 silly audit   postcss: [ '8.3.11' ],
+30 silly audit   'postcss-js': [ '3.0.3' ],
+30 silly audit   'postcss-load-config': [ '3.1.0' ],
+30 silly audit   'postcss-nested': [ '5.0.6' ],
+30 silly audit   'postcss-selector-parser': [ '6.0.6' ],
+30 silly audit   'postcss-value-parser': [ '4.1.0', '3.3.1' ],
+30 silly audit   'pretty-hrtime': [ '1.0.3' ],
+30 silly audit   purgecss: [ '4.0.3' ],
+30 silly audit   'queue-microtask': [ '1.2.3' ],
+30 silly audit   'quick-lru': [ '5.1.1' ],
+30 silly audit   readdirp: [ '3.6.0' ],
+30 silly audit   'reduce-css-calc': [ '2.1.8' ],
+30 silly audit   resolve: [ '1.20.0' ],
+30 silly audit   reusify: [ '1.0.4' ],
+30 silly audit   'rgb-regex': [ '1.0.1' ],
+30 silly audit   'rgba-regex': [ '1.0.0' ],
+30 silly audit   rimraf: [ '3.0.2' ],
+30 silly audit   'run-parallel': [ '1.2.0' ],
+30 silly audit   'simple-swizzle': [ '0.2.2' ],
+30 silly audit   'source-map-js': [ '0.6.2' ],
+30 silly audit   tmp: [ '0.2.1' ],
+30 silly audit   'to-regex-range': [ '5.0.1' ],
+30 silly audit   universalify: [ '2.0.0' ],
+30 silly audit   'util-deprecate': [ '1.0.2' ],
+30 silly audit   wrappy: [ '1.0.2' ],
+30 silly audit   xtend: [ '4.0.2' ],
+30 silly audit   yaml: [ '1.10.2' ],
+30 silly audit   tailwindcss: [ '2.2.19' ]
+30 silly audit }
+31 verbose reify failed optional dependency /home/Tailwind/node_modules/fsevents
+32 silly reify mark deleted [ '/home/Tailwind/node_modules/fsevents' ]
+33 http cache tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-2.2.19.tgz 0ms (cache hit)
+34 silly tarball no local data for tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-2.2.19.tgz. Extracting by manifest.
+35 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 454ms
+36 silly audit report {
+36 silly audit report   'brace-expansion': [
+36 silly audit report     {
+36 silly audit report       id: 1105443,
+36 silly audit report       url: 'https://github.com/advisories/GHSA-v6h2-p8h4-qcjw',
+36 silly audit report       title: 'brace-expansion Regular Expression Denial of Service vulnerability',
+36 silly audit report       severity: 'low',
+36 silly audit report       vulnerable_versions: '>=1.0.0 <=1.1.11',
+36 silly audit report       cwe: [Array],
+36 silly audit report       cvss: [Object]
+36 silly audit report     }
+36 silly audit report   ],
+36 silly audit report   braces: [
+36 silly audit report     {
+36 silly audit report       id: 1098094,
+36 silly audit report       url: 'https://github.com/advisories/GHSA-grv7-fg5c-xmjg',
+36 silly audit report       title: 'Uncontrolled resource consumption in braces',
+36 silly audit report       severity: 'high',
+36 silly audit report       vulnerable_versions: '<3.0.3',
+36 silly audit report       cwe: [Array],
+36 silly audit report       cvss: [Object]
+36 silly audit report     }
+36 silly audit report   ],
+36 silly audit report   micromatch: [
+36 silly audit report     {
+36 silly audit report       id: 1098681,
+36 silly audit report       url: 'https://github.com/advisories/GHSA-952p-6rrq-rcjv',
+36 silly audit report       title: 'Regular Expression Denial of Service (ReDoS) in micromatch',
+36 silly audit report       severity: 'moderate',
+36 silly audit report       vulnerable_versions: '<4.0.8',
+36 silly audit report       cwe: [Array],
+36 silly audit report       cvss: [Object]
+36 silly audit report     }
+36 silly audit report   ],
+36 silly audit report   minimatch: [
+36 silly audit report     {
+36 silly audit report       id: 1096485,
+36 silly audit report       url: 'https://github.com/advisories/GHSA-f8q6-p94x-37v3',
+36 silly audit report       title: 'minimatch ReDoS vulnerability',
+36 silly audit report       severity: 'high',
+36 silly audit report       vulnerable_versions: '<3.0.5',
+36 silly audit report       cwe: [Array],
+36 silly audit report       cvss: [Object]
+36 silly audit report     }
+36 silly audit report   ],
+36 silly audit report   minimist: [
+36 silly audit report     {
+36 silly audit report       id: 1097678,
+36 silly audit report       url: 'https://github.com/advisories/GHSA-xvch-5gv4-984h',
+36 silly audit report       title: 'Prototype Pollution in minimist',
+36 silly audit report       severity: 'critical',
+36 silly audit report       vulnerable_versions: '>=1.0.0 <1.2.6',
+36 silly audit report       cwe: [Array],
+36 silly audit report       cvss: [Object]
+36 silly audit report     }
+36 silly audit report   ],
+36 silly audit report   nanoid: [
+36 silly audit report     {
+36 silly audit report       id: 1109563,
+36 silly audit report       url: 'https://github.com/advisories/GHSA-mwcw-c2x4-8c55',
+36 silly audit report       title: 'Predictable results in nanoid generation when given non-integer values',
+36 silly audit report       severity: 'moderate',
+36 silly audit report       vulnerable_versions: '<3.3.8',
+36 silly audit report       cwe: [Array],
+36 silly audit report       cvss: [Object]
+36 silly audit report     },
+36 silly audit report     {
+36 silly audit report       id: 1109578,
+36 silly audit report       url: 'https://github.com/advisories/GHSA-qrpm-p2h7-hrv2',
+36 silly audit report       title: 'Exposure of Sensitive Information to an Unauthorized Actor in nanoid',
+36 silly audit report       severity: 'moderate',
+36 silly audit report       vulnerable_versions: '>=3.0.0 <3.1.31',
+36 silly audit report       cwe: [Array],
+36 silly audit report       cvss: [Object]
+36 silly audit report     }
+36 silly audit report   ],
+36 silly audit report   postcss: [
+36 silly audit report     {
+36 silly audit report       id: 1109574,
+36 silly audit report       url: 'https://github.com/advisories/GHSA-7fh5-64p2-3v2j',
+36 silly audit report       title: 'PostCSS line return parsing error',
+36 silly audit report       severity: 'moderate',
+36 silly audit report       vulnerable_versions: '<8.4.31',
+36 silly audit report       cwe: [Array],
+36 silly audit report       cvss: [Object]
+36 silly audit report     }
+36 silly audit report   ],
+36 silly audit report   tmp: [
+36 silly audit report     {
+36 silly audit report       id: 1109537,
+36 silly audit report       url: 'https://github.com/advisories/GHSA-52f5-9888-hmc6',
+36 silly audit report       title: 'tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter',
+36 silly audit report       severity: 'low',
+36 silly audit report       vulnerable_versions: '<=0.2.3',
+36 silly audit report       cwe: [Array],
+36 silly audit report       cvss: [Object]
+36 silly audit report     }
+36 silly audit report   ]
+36 silly audit report }
+37 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion cache-miss
+38 silly packumentCache corgi:https://registry.npmjs.org/braces cache-miss
+39 silly packumentCache corgi:https://registry.npmjs.org/micromatch cache-miss
+40 silly packumentCache corgi:https://registry.npmjs.org/minimatch cache-miss
+41 silly packumentCache corgi:https://registry.npmjs.org/minimist cache-miss
+42 silly packumentCache corgi:https://registry.npmjs.org/nanoid cache-miss
+43 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+44 silly packumentCache corgi:https://registry.npmjs.org/tmp cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/brace-expansion 340ms (cache revalidated)
+46 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion set size:16192 disposed:false
+47 http fetch GET 200 https://registry.npmjs.org/micromatch 552ms (cache revalidated)
+48 silly packumentCache corgi:https://registry.npmjs.org/micromatch set size:71776 disposed:false
+49 http fetch GET 200 https://registry.npmjs.org/braces 565ms (cache revalidated)
+50 silly packumentCache corgi:https://registry.npmjs.org/braces set size:35919 disposed:false
+51 http fetch GET 200 https://registry.npmjs.org/minimatch 607ms (cache revalidated)
+52 silly packumentCache corgi:https://registry.npmjs.org/minimatch set size:145311 disposed:false
+53 http fetch GET 200 https://registry.npmjs.org/tmp 603ms (cache revalidated)
+54 silly packumentCache corgi:https://registry.npmjs.org/tmp set size:23979 disposed:false
+55 http fetch GET 200 https://registry.npmjs.org/postcss 644ms (cache revalidated)
+56 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:337129 disposed:false
+57 http fetch GET 200 https://registry.npmjs.org/nanoid 878ms (cache revalidated)
+58 silly packumentCache corgi:https://registry.npmjs.org/nanoid set size:144434 disposed:false
+59 http fetch GET 200 https://registry.npmjs.org/minimist 946ms (cache revalidated)
+60 silly packumentCache corgi:https://registry.npmjs.org/minimist set size:29263 disposed:false
+61 silly packumentCache corgi:https://registry.npmjs.org/chokidar cache-miss
+62 http fetch GET 200 https://registry.npmjs.org/chokidar 207ms (cache revalidated)
+63 silly packumentCache corgi:https://registry.npmjs.org/chokidar set size:119454 disposed:false
+64 silly packumentCache corgi:https://registry.npmjs.org/fast-glob cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/fast-glob 229ms (cache revalidated)
+66 silly packumentCache corgi:https://registry.npmjs.org/fast-glob set size:86036 disposed:false
+67 silly packumentCache corgi:https://registry.npmjs.org/glob cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/glob 434ms (cache revalidated)
+69 silly packumentCache corgi:https://registry.npmjs.org/glob set size:159574 disposed:false
+70 silly packumentCache corgi:https://registry.npmjs.org/detective cache-miss
+71 http fetch GET 200 https://registry.npmjs.org/detective 175ms (cache revalidated)
+72 silly packumentCache corgi:https://registry.npmjs.org/detective set size:26454 disposed:false
+73 silly packumentCache corgi:https://registry.npmjs.org/autoprefixer cache-miss
+74 silly packumentCache corgi:https://registry.npmjs.org/postcss-js cache-miss
+75 silly packumentCache corgi:https://registry.npmjs.org/postcss-nested cache-miss
+76 silly packumentCache corgi:https://registry.npmjs.org/purgecss cache-miss
+77 silly packumentCache corgi:https://registry.npmjs.org/tailwindcss cache-miss
+78 http fetch GET 200 https://registry.npmjs.org/postcss-js 274ms (cache revalidated)
+79 silly packumentCache corgi:https://registry.npmjs.org/postcss-js set size:23851 disposed:false
+80 http fetch GET 200 https://registry.npmjs.org/tailwindcss 336ms (cache revalidated)
+81 silly packumentCache corgi:https://registry.npmjs.org/tailwindcss set size:4566748 disposed:false
+82 http fetch GET 200 https://registry.npmjs.org/postcss-nested 600ms (cache revalidated)
+83 silly packumentCache corgi:https://registry.npmjs.org/postcss-nested set size:41645 disposed:false
+84 http fetch GET 200 https://registry.npmjs.org/autoprefixer 628ms (cache revalidated)
+85 silly packumentCache corgi:https://registry.npmjs.org/autoprefixer set size:293469 disposed:false
+86 http fetch GET 200 https://registry.npmjs.org/purgecss 1106ms (cache revalidated)
+87 silly packumentCache corgi:https://registry.npmjs.org/purgecss set size:98984 disposed:false
+88 http fetch GET 200 https://registry.npmjs.org/tailwindcss/-/tailwindcss-2.2.19.tgz 18497ms (cache miss)
+89 silly ADD
+90 silly CHANGE node_modules/tailwindcss
+91 verbose cwd /home/Tailwind
+92 verbose os Linux 5.15.149-android13-8-00008-gbe074b05e5af-ab12096863
+93 verbose node v22.15.1
+94 verbose npm  v10.9.1
+95 verbose exit 0
+96 info ok
