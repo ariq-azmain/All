@@ -1,43 +1,115 @@
+/* Nav.css — keep links side-by-side even on small screens */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
 nav {
-    display: block;
-    width: 99%;
-    background-color: #0c2429;
-    padding: 100px;
-}
-div{
-   width: 100%;
-}
-nav div img {
-    width: 19vw;
-    height: 15vw;
+  display: flex;
+  flex-direction: row;       /* left → right */
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 1rem;
+  background:#545454;
+  border-bottom: 1px solid #e9e9e9;
+  position: relative;
+  z-index: 50;
+  direction: ltr;            /* prevent accidental RTL layout */
 }
 
+/* override any ordering applied elsewhere */
+nav > * { order: 0 !important; }
+nav, nav * { direction: ltr !important; }
+
+/* logo container (first div) and image */
+nav > div:first-child {
+  display: flex;
+  align-items: center;
+}
+nav > div:first-child img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+}
+
+/* links list: keep them inline on all screen sizes */
 nav ul {
-    margin-right: 10px;
-    position: absolute;
-    right: 0px;
-    top: 15px;
+  display: flex;
+  flex-direction: row;
+  gap: 0.75rem;
+  align-items: center;
+  list-style: none;
+  margin-left: auto;         /* pushes links to the right of the logo */
+  -webkit-padding-start: 0;  /* legacy browsers */
+  flex-wrap: nowrap;         /* do NOT wrap to next line */
+  overflow-x: auto;          /* allow horizontal scroll if needed */
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  white-space: nowrap;
+  padding: 0;                /* remove default ul padding */
 }
 
-nav ul li {
-    display: inline;
-    list-style: none;
-    margin: 3px;
-    border-radius: 20px;
-    padding: 5px;
-    background-color: #00488bac;
-    transition: all 0.5s ease-in-out; 
-}
+/* ensure stable ordering */
+nav ul > li { order: 0 !important; }
 
+/* link appearance */
 nav ul li a {
-    text-decoration: none;
-    font-weight: bolder;
-    font-family: Verdana;
-    color: #d0ffe3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.75rem;
+  color: #111827;
+  text-decoration: none;
+  background: rgb(150,255,254);
+  color: #0c0a27;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.6s ease-in-out, color 0.6s ease-in-out;
+  white-space: nowrap;
 }
 
-nav ul li:hover {
-    background-color: #e164c4c3;
-    color: #cbc6ffc3;
-    border-radius: 5px;
+/* hover / focus */
+nav ul li a:hover,
+nav ul li a:focus{
+  background: rgb(81,40,14);
+  color: #ffbbff;
+  outline: none;
+}
+nav ul li a:active{
+   color: #f00000;
+   background-color: #3900f0;
+   
+}
+
+/* small-screen adjustments — still inline (no display:none) */
+@media (max-width: 768px) {
+  nav {
+    padding: 0.45rem 0.75rem;
+    gap: 0.5rem;
+  }
+
+  nav > div:first-child img {
+    width: 40px;
+    height: 40px;
+  }
+
+  nav ul {
+    gap: 0.5rem;
+    /* keep flex-wrap: nowrap and horizontal scrolling */
+  }
+
+  nav ul li a {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Optional: hide visual scrollbar but keep scrolling (unobtrusive)
+   Remove if you want the scrollbar visible on desktop. */
+nav ul::-webkit-scrollbar { height: 8px; }
+nav ul::-webkit-scrollbar-track { background: transparent; }
+nav ul::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.12);
+  border-radius: 8px;
 }

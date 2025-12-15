@@ -1,5 +1,26 @@
 .img img{
    height: auto;
    width: 100vw;
+   filter: blur(2px);
+   opacity: 0.7;
+}
+.img{
+   overflow: hidden;
+   border-radius: 25%;
+}
+.text{
+   display: fflex
+   justify-content: center;
+   align-items: center;
+}
+h1{
+   font-size: 30px;
+}
+@media (max-width:1400px, min-width:900px){
    
+}
+@media (max-width:740px, min-width: 435px){
+   h1{
+   font-size: 23px;
+}
 }
